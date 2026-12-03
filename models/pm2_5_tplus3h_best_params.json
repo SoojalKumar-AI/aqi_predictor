@@ -1,6 +1,6 @@
 {
   "catboost_regressor": {
-    "timestamp": "2026-12-01T20:42:02.704913Z",
+    "timestamp": "2026-12-03T01:52:17.017146Z",
     "task_type": "regression",
     "scorer": "r2",
     "cv_folds": 3,
@@ -12,7 +12,7 @@
       "k_top_requested": 50,
       "k_top_effective": 50
     },
-    "best_cv_score": 0.9340738842977858,
+    "best_cv_score": 0.9313476749062751,
     "best_params": {},
     "selected_features_after_selection": [
       "num__carbon_monoxide",
