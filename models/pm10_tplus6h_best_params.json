@@ -1,6 +1,6 @@
 {
   "xgboost_regressor": {
-    "timestamp": "2026-12-13T17:25:06.030504Z",
+    "timestamp": "2026-12-14T18:59:46.775750Z",
     "task_type": "regression",
     "scorer": "r2",
     "cv_folds": 3,
@@ -12,7 +12,7 @@
       "k_top_requested": 50,
       "k_top_effective": 50
     },
-    "best_cv_score": 0.6629163124271735,
+    "best_cv_score": 0.6048056494704365,
     "best_params": {},
     "selected_features_after_selection": [
       "num__carbon_monoxide",
