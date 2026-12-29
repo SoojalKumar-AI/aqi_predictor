@@ -1,6 +1,6 @@
 {
   "lightgbm_regressor": {
-    "timestamp": "2026-12-28T11:04:59.544864Z",
+    "timestamp": "2026-12-29T10:44:08.117987Z",
     "task_type": "regression",
     "scorer": "r2",
     "cv_folds": 3,
@@ -12,7 +12,7 @@
       "k_top_requested": 50,
       "k_top_effective": 50
     },
-    "best_cv_score": 0.854864237458143,
+    "best_cv_score": 0.8603178945008608,
     "best_params": {},
     "selected_features_after_selection": [
       "num__carbon_monoxide",
